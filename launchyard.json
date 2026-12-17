@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Rustic Catacomb",
+    "slug": "rustic-catacomb",
+    "genre": "maze",
+    "seed": 237193491,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "wanderers",
+        "name": "Wanderers",
+        "desc": "Ghosts that roam and sometimes chase"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "cruise",
+        "name": "Cruise Control",
+        "desc": "Keeps heading the same way and turns when the path opens"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "power_pellets",
+        "name": "Power Pellets",
+        "desc": "Big pellets let you eat the ghosts",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "Eat the big corner pellets to frighten the ghosts, then eat them for points."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_crt",
+        "name": "Amber CRT",
+        "desc": "Warm amber on near black, buzzing square-wave sound",
+        "extra": {
+          "accent": "#FFB000",
+          "bg": "#1A1200",
+          "danger": "#FF5A36",
+          "root": "110.0",
+          "scale": "0, 3, 5, 7, 10",
+          "tempo": "112",
+          "text": "#FFE8B0",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 13,
+      "hue_shift": 1,
+      "targets": 4,
+      "tick_ms": 120,
+      "tone_shift": -4,
+      "turn_limit": 1162,
+      "width": 22
+    },
+    "description": "Rustic Catacomb is a maze chase with Cruise Control movement, Wanderers as hazards and Power Pellets rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "b781a93a591462a22e4a0a1531757cf9b9c1e53a33f83406ae0fc6c274e1fa6b",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "rustic_catacomb/__init__.py",
+    "rustic_catacomb/__main__.py",
+    "rustic_catacomb/base.py",
+    "rustic_catacomb/game.py",
+    "rustic_catacomb/audio.py",
+    "rustic_catacomb/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}

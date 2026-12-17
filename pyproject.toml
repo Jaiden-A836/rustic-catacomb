@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rustic-catacomb"
+version = "0.1.0"
+description = "Rustic Catacomb is a maze chase with Cruise Control movement, Wanderers as hazards and Power Pellets rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+rustic-catacomb = "rustic_catacomb.__main__:main"
+
+[tool.setuptools]
+packages = ["rustic_catacomb"]
